@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DirectCAD — Modeleur 3D direct</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="quick-access">
+      <span id="app-title">DirectCAD</span>
+      <button id="qa-new" title="Nouvelle session">Nouveau</button>
+      <button id="qa-open" title="Charger un modèle">Charger</button>
+      <button id="qa-save" title="Sauvegarder">Sauvegarder</button>
+      <button id="qa-undo" title="Annuler">↶</button>
+      <button id="qa-redo" title="Répéter">↷</button>
+      <span id="doc-name">Sans nom</span>
+    </header>
+    <nav id="ribbon"></nav>
+    <div id="main-area">
+      <aside id="structure-pane">
+        <h2>Structure</h2>
+        <div id="structure-tree"></div>
+      </aside>
+      <div id="viewport-wrap">
+        <canvas id="viewport"></canvas>
+        <div id="sketch-overlay"></div>
+        <div id="selection-panel" class="hidden"></div>
+      </div>
+    </div>
+    <footer id="status-bar">
+      <span id="status-message">Prêt</span>
+      <span id="status-coords"></span>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

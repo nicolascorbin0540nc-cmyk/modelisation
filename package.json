@@ -1,0 +1,27 @@
+{
+  "name": "directcad",
+  "version": "0.1.0",
+  "description": "DirectCAD — modeleur 3D direct open source inspiré de Creo Elements/Direct Modeling",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "electron": "electron electron/main.js"
+  },
+  "dependencies": {
+    "three": "^0.187.0",
+    "three-bvh-csg": "^0.0.19",
+    "three-mesh-bvh": "^0.9.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "electron": "^33.2.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}
